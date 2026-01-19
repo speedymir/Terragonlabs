@@ -1,0 +1,22 @@
+======================================================================
+Zden Level 5 - Exhaustive Solver
+Testing all hint interpretations systematically
+======================================================================
+
+Base metrics extracted (no hints applied yet):
+  Shell pixels (first 5): [2484. 1384. 1072. 1256. 1230.]
+  Tested: 100...  Tested: 200...  Tested: 300...  Tested: 400...  Tested: 500...
+
+Testing hints as special indices...
+
+
+Testing mini-puzzle as direct encoding...
+
+
+Testing hints applied AFTER pairing...
+
+
+======================================================================
+Total tested: 571
+No solution found.
+======================================================================
