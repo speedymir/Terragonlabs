@@ -1,0 +1,24 @@
+======================================================================
+Zden Level 5 - Final Comprehensive Push
+Testing alternate orderings and all combinations
+======================================================================
+
+Extracted metrics for 64 rectangles
+
+Testing ordering: reading_order
+  Tested: 200...
+Testing ordering: by_area
+  Tested: 400...  Tested: 600...
+Testing ordering: by_area_rev
+  Tested: 800...
+Testing ordering: by_position_x
+  Tested: 1000...  Tested: 1200...
+Testing ordering: by_position_y
+  Tested: 1400...
+
+Trying direct nibble encoding...
+
+
+======================================================================
+Total tested: 1548
+======================================================================
